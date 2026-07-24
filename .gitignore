@@ -1,0 +1,7 @@
+data/*.json
+data/*.tmp
+data/*.log
+data/ready.json
+data/settings.json
+data/test-fixtures/
+data/session-states/
